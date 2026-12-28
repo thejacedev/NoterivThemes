@@ -1,0 +1,27 @@
+{
+  "id": "tiemessen-dark",
+  "name": "Tiemessen Dark",
+  "author": "Luc Tiemessen — port Noteriv par J.-X.",
+  "version": "1.0.0",
+  "description": "Palette « notes in the margin » (luctiemessen.github.io, tokens.css) — mode sombre choisi à la main par l'auteur. Un papier, trois encres, un accent vert.",
+  "colors": {
+    "bgPrimary": "#1c1d1b",
+    "bgSecondary": "#232421",
+    "bgTertiary": "#272824",
+    "border": "#33342f",
+    "textPrimary": "#e9e6e0",
+    "textSecondary": "#bfbab1",
+    "textMuted": "#969186",
+    "accent": "#8bc6a1",
+    "green": "#8bc6a1",
+    "red": "#e9e6e0",
+    "yellow": "#e9e6e0",
+    "blue": "#e9e6e0",
+    "mauve": "#e9e6e0",
+    "peach": "#e9e6e0",
+    "teal": "#969186",
+    "pink": "#e9e6e0",
+    "scrollbar": "#33342f",
+    "scrollbarHover": "#4a4b45"
+  }
+}

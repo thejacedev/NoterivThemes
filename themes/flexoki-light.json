@@ -1,0 +1,27 @@
+{
+  "id": "flexoki-light",
+  "name": "Flexoki Light",
+  "author": "Steph Ango (Flexoki, MIT) — port Noteriv par J.-X.",
+  "version": "1.0.0",
+  "description": "Palette Flexoki (stephango.com/flexoki) — encre et papier chauds, mode clair. textMuted relevé à base-500 pour la lisibilité des métadonnées.",
+  "colors": {
+    "bgPrimary": "#FFFCF0",
+    "bgSecondary": "#F2F0E5",
+    "bgTertiary": "#E6E4D9",
+    "border": "#CECDC3",
+    "textPrimary": "#100F0F",
+    "textSecondary": "#6F6E69",
+    "textMuted": "#878580",
+    "accent": "#24837B",
+    "green": "#66800B",
+    "red": "#AF3029",
+    "yellow": "#AD8301",
+    "blue": "#205EA6",
+    "mauve": "#5E409D",
+    "peach": "#BC5215",
+    "teal": "#2F968D",
+    "pink": "#A02F6F",
+    "scrollbar": "#CECDC3",
+    "scrollbarHover": "#B7B5AC"
+  }
+}
