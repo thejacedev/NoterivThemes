@@ -151,6 +151,34 @@
       "author": "Jace Sleeman",
       "file": "themes/mocha.json",
       "type": "dark"
+    },
+    {
+      "id": "tiemessen-light",
+      "name": "Tiemessen light",
+      "author": "Christian Simon",
+      "file": "themes/tiemessen-light.json",
+      "type": "light"
+    },
+    {
+      "id": "tiemessen-dark",
+      "name": "Tiemessen dark",
+      "author": "Christian Simon",
+      "file": "themes/tiemessen-dark.json",
+      "type": "dark"
+    },
+    {
+      "id": "flexoki-light",
+      "name": "Flexoki light",
+      "author": "Christian Simon",
+      "file": "themes/flexoki-light.json",
+      "type": "light"
+    },
+    {
+      "id": "flexoki-dark",
+      "name": "Flexoki dark",
+      "author": "Christian Simon",
+      "file": "themes/flexoki-dark.json",
+      "type": "dark"
     }
   ]
 }
