@@ -1,0 +1,27 @@
+{
+  "id": "flexoki-dark",
+  "name": "Flexoki Dark",
+  "author": "Steph Ango (Flexoki, MIT) — port Noteriv par J.-X.",
+  "version": "1.0.0",
+  "description": "Palette Flexoki (stephango.com/flexoki) — encre et papier chauds, mode sombre. Accents au niveau 400 comme prescrit Flexoki.",
+  "colors": {
+    "bgPrimary": "#100F0F",
+    "bgSecondary": "#1C1B1A",
+    "bgTertiary": "#282726",
+    "border": "#403E3C",
+    "textPrimary": "#CECDC3",
+    "textSecondary": "#878580",
+    "textMuted": "#6F6E69",
+    "accent": "#3AA99F",
+    "green": "#879A39",
+    "red": "#D14D41",
+    "yellow": "#D0A215",
+    "blue": "#4385BE",
+    "mauve": "#8B7EC8",
+    "peach": "#DA702C",
+    "teal": "#2F968D",
+    "pink": "#CE5D97",
+    "scrollbar": "#403E3C",
+    "scrollbarHover": "#575653"
+  }
+}

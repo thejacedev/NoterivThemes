@@ -1,0 +1,27 @@
+{
+  "id": "tiemessen-light",
+  "name": "Tiemessen Light",
+  "author": "Luc Tiemessen — port Noteriv par J.-X.",
+  "version": "1.0.0",
+  "description": "Palette « notes in the margin » (luctiemessen.github.io, tokens.css) — un papier, trois encres, un accent vert réservé au cliquable. Titres h2-h6 et code neutres (encre), comme sur le site.",
+  "colors": {
+    "bgPrimary": "#f7f5f1",
+    "bgSecondary": "#fdfcfa",
+    "bgTertiary": "#eeebe4",
+    "border": "#e3dfd6",
+    "textPrimary": "#1d1c1a",
+    "textSecondary": "#4a4741",
+    "textMuted": "#736e65",
+    "accent": "#2f6f4f",
+    "green": "#2f6f4f",
+    "red": "#1d1c1a",
+    "yellow": "#1d1c1a",
+    "blue": "#1d1c1a",
+    "mauve": "#1d1c1a",
+    "peach": "#1d1c1a",
+    "teal": "#736e65",
+    "pink": "#1d1c1a",
+    "scrollbar": "#e3dfd6",
+    "scrollbarHover": "#cbc5b9"
+  }
+}
