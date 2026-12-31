@@ -154,28 +154,28 @@
     },
     {
       "id": "tiemessen-light",
-      "name": "Tiemessen light",
+      "name": "Tiemessen Light",
       "author": "Christian Simon",
       "file": "themes/tiemessen-light.json",
       "type": "light"
     },
     {
       "id": "tiemessen-dark",
-      "name": "Tiemessen dark",
+      "name": "Tiemessen Dark",
       "author": "Christian Simon",
       "file": "themes/tiemessen-dark.json",
       "type": "dark"
     },
     {
       "id": "flexoki-light",
-      "name": "Flexoki light",
+      "name": "Flexoki Light",
       "author": "Christian Simon",
       "file": "themes/flexoki-light.json",
       "type": "light"
     },
     {
       "id": "flexoki-dark",
-      "name": "Flexoki dark",
+      "name": "Flexoki Dark",
       "author": "Christian Simon",
       "file": "themes/flexoki-dark.json",
       "type": "dark"

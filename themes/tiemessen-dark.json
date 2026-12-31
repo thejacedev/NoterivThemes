@@ -1,9 +1,9 @@
 {
   "id": "tiemessen-dark",
   "name": "Tiemessen Dark",
-  "author": "Luc Tiemessen — port Noteriv par J.-X.",
+  "author": "Luc Tiemessen, ported to Noteriv by J.-X.",
   "version": "1.0.0",
-  "description": "Palette « notes in the margin » (luctiemessen.github.io, tokens.css) — mode sombre choisi à la main par l'auteur. Un papier, trois encres, un accent vert.",
+  "description": "The palette of \"notes in the margin\" (luctiemessen.github.io), in the dark version its author chose by hand: one paper, three inks, one green accent.",
   "colors": {
     "bgPrimary": "#1c1d1b",
     "bgSecondary": "#232421",

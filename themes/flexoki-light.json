@@ -1,9 +1,9 @@
 {
   "id": "flexoki-light",
   "name": "Flexoki Light",
-  "author": "Steph Ango (Flexoki, MIT) — port Noteriv par J.-X.",
+  "author": "Steph Ango (Flexoki, MIT), ported to Noteriv by J.-X.",
   "version": "1.0.0",
-  "description": "Palette Flexoki (stephango.com/flexoki) — encre et papier chauds, mode clair. textMuted relevé à base-500 pour la lisibilité des métadonnées.",
+  "description": "The Flexoki palette (stephango.com/flexoki): warm ink on warm paper, in light. Muted text is one step darker, so dates and labels stay readable.",
   "colors": {
     "bgPrimary": "#FFFCF0",
     "bgSecondary": "#F2F0E5",

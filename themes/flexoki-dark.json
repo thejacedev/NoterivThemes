@@ -1,9 +1,9 @@
 {
   "id": "flexoki-dark",
   "name": "Flexoki Dark",
-  "author": "Steph Ango (Flexoki, MIT) — port Noteriv par J.-X.",
+  "author": "Steph Ango (Flexoki, MIT), ported to Noteriv by J.-X.",
   "version": "1.0.0",
-  "description": "Palette Flexoki (stephango.com/flexoki) — encre et papier chauds, mode sombre. Accents au niveau 400 comme prescrit Flexoki.",
+  "description": "The Flexoki palette (stephango.com/flexoki): warm ink and paper, in dark. Accents use the 400 shades, as Flexoki asks for.",
   "colors": {
     "bgPrimary": "#100F0F",
     "bgSecondary": "#1C1B1A",
